@@ -3,7 +3,7 @@
 Final project — *Programming for Data Science* (ESILV).
 Knowledge Discovery in Databases (KDD) on a multidimensional dataset, **queried in SQL with DuckDB**: **NOAA/NCEI-WDS Global Historical Tsunami Database** (export of 2023-09-11, 1 443 events).
 
-**Team:** FirstName FamilyName (team head) · FirstName FamilyName · FirstName FamilyName
+**Team:** Tom Ringot (team head) · FirstName FamilyName · FirstName FamilyName
 
 ## Dataset
 | Dimension | Columns |
@@ -22,7 +22,7 @@ Knowledge Discovery in Databases (KDD) on a multidimensional dataset, **queried 
 
 ## Repository content
 ```
-├── familyNameLeader_notebook.ipynb   # full KDD pipeline, functions + main block (executed)
+├── Ringot_notebook.ipynb            # full KDD pipeline, functions + main block (executed)
 ├── dashboard.html                    # static export of the dashboard (evidence)
 ├── data/tsunamis.csv                 # raw data
 ├── requirements.txt
@@ -33,7 +33,7 @@ Knowledge Discovery in Databases (KDD) on a multidimensional dataset, **queried 
 ```bash
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-jupyter lab familyNameLeader_notebook.ipynb            # Run All
+jupyter lab Ringot_notebook.ipynb                     # Run All
 ```
 The last cell (`main()`) runs the pipeline, exports `dashboard.html` and launches the **interactive Dash dashboard** on <http://127.0.0.1:8050> (year range + minimum validity filters).
 Set `LAUNCH_DASH=0` to skip the live server.
